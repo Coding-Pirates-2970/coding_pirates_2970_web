@@ -20,7 +20,7 @@ tasks.forEach(([emoji,title,level,description,hint,bonus],i)=>{
   const card=document.createElement("article");
   card.className="quest level"+level;
   card.dataset.level=level;
-  card.innerHTML=`<div class="line meta"><span>QUEST ${String(i+1).padStart(2,"0")}</span><span class="difficulty">${levels[level].toUpperCase()}</span></div><div class="art"><div class="emoji" aria-hidden="true">${emoji}</div><div class="stars" aria-label="${level} stjerner">${"★".repeat(level)}</div></div><h2>${title}</h2><p class="description">${description}</p><p class="bonus"><strong>⭐ Bonus:</strong> ${bonus}</p><details><summary>💡 Vis hint</summary><p>${hint}</p></details><label class="check"><input type="checkbox"><span>Jeg har klaret den!</span></label>`;
+  card.innerHTML=`<div class="line meta"><span>UDFORDRING ${String(i+1).padStart(2,"0")}</span><span class="difficulty">${levels[level].toUpperCase()}</span></div><div class="art"><div class="emoji" aria-hidden="true">${emoji}</div><div class="stars" aria-label="${level} stjerner">${"★".repeat(level)}</div></div><h2>${title}</h2><p class="description">${description}</p><p class="bonus"><strong>⭐ Bonus:</strong> ${bonus}</p><details><summary>💡 Vis hint</summary><p>${hint}</p></details><label class="check"><input type="checkbox"><span>Jeg har klaret den!</span></label>`;
   card.querySelector("input").addEventListener("change",e=>{if(e.target.checked)done.add(i);else done.delete(i);save();update();});
   grid.append(card);
 });
