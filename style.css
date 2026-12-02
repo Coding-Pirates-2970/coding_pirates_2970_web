@@ -130,3 +130,16 @@ h2 { margin: 0 0 1rem; }
 
 .resource:hover,
 .resource:focus-visible { text-decoration: underline; }
+
+.sidebar {
+  display: grid;
+  gap: 1rem;
+}
+
+.resource small {
+  display: block;
+  margin-top: 0.25rem;
+  color: #cbd9cd;
+  font-size: 0.875rem;
+  font-weight: 400;
+}
