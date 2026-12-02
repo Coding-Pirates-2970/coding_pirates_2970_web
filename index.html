@@ -4,44 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b211b">
-  <title>2026 Jule Udfordringer</title>
+  <meta name="description" content="Find projekter og kodeudfordringer fra Coding Pirates Hørsholm.">
+  <title>Coding Pirates Hørsholm</title>
+  <link rel="icon" href="images/Coding-Pirate-Logo-512px.png" type="image/png">
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
 <body>
+  <header class="hero">
+    <img class="hero-image" src="images/logoer/klassisk.webp" width="1920" height="819" alt="">
+    <div class="brand">
+      <img src="images/Coding-Pirate-Logo-512px.png" width="56" height="56" alt="">
+      <h1>Coding Pirates Hørsholm</h1>
+    </div>
+  </header>
+
   <main>
-    <header class="hero">
-      <div class="brand">
-        <img src="images/Coding-Pirate-Logo-512px.png" width="56" height="56" alt="">
-        <p>Coding Pirates Hørsholm</p>
-      </div>
-      <h1>2026 Jule Udfordringer</h1>
-      <p>11 udfordringer. Masser af muligheder.</p>
-      <a class="scratch" href="https://scratch.mit.edu/projects/editor/" target="_blank" rel="noopener noreferrer">Åbn Scratch ↗</a>
-    </header>
-
-    <section class="progress" aria-label="Din fremgang">
-      <div class="line"><strong>Din fremgang</strong><strong id="stars"></strong></div>
-      <progress id="progress" aria-label="Gennemførte udfordringer" max="11" value="0"></progress>
-      <p id="count" aria-live="polite"></p>
-      <small id="storage-note">Din fremgang gemmes i denne browser.</small>
-    </section>
-
-    <nav aria-label="Filtrer udfordringer">
-      <button data-filter="0" aria-pressed="true">Alle</button>
-      <button data-filter="1" aria-pressed="false">🟢 Let</button>
-      <button data-filter="2" aria-pressed="false">🟡 Mellem</button>
-      <button data-filter="3" aria-pressed="false">🔴 Svær</button>
-    </nav>
-
-    <section id="quests" class="grid" aria-label="Kodeudfordringer"></section>
-
-    <footer>
-      <button id="reset">Nulstil fremgang</button>
-      <p>Lav din egen løsning – der er mange måder at kode på!</p>
-    </footer>
-
-    <noscript>Slå JavaScript til for at se udfordringerne.</noscript>
+    <h2>Projekter</h2>
+    <ul class="projects">
+      <li>
+        <a class="project" href="subpages/jule-udfordringer-2026/index.html">
+          <h3>2026 Jule Udfordringer</h3>
+          <p>Prøv 11 Scratch-udfordringer, og hold styr på, hvilke du har klaret.</p>
+        </a>
+      </li>
+    </ul>
   </main>
 </body>
 </html>
